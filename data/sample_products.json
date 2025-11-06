@@ -1,0 +1,83 @@
+[
+  {
+    "name": "Classic T-Shirt",
+    "description": "Soft cotton t-shirt",
+    "category": {
+      "name": "Apparel"
+    },
+    "tags": [
+      "clothing",
+      "tshirt",
+      "casual"
+    ],
+    "attributes": {
+      "brand": "Acme",
+      "material": "cotton"
+    },
+    "variants": [
+      {
+        "sku": "TS-RED-M",
+        "attributes": {
+          "color": "red",
+          "size": "M"
+        },
+        "price": 14.99,
+        "stock": 25
+      },
+      {
+        "sku": "TS-BLU-L",
+        "attributes": {
+          "color": "blue",
+          "size": "L"
+        },
+        "price": 15.99,
+        "stock": 10
+      }
+    ],
+    "reviews": [
+      {
+        "user": "alice",
+        "rating": 5,
+        "comment": "Great fit!"
+      },
+      {
+        "user": "bob",
+        "rating": 4,
+        "comment": "Good quality."
+      }
+    ]
+  },
+  {
+    "name": "Wireless Headphones",
+    "description": "Noise-cancelling over-ear headphones",
+    "category": {
+      "name": "Electronics"
+    },
+    "tags": [
+      "audio",
+      "headphones",
+      "wireless"
+    ],
+    "attributes": {
+      "brand": "SoundMax",
+      "batteryLife": "30h"
+    },
+    "variants": [
+      {
+        "sku": "WH-STD",
+        "attributes": {
+          "color": "black"
+        },
+        "price": 79.99,
+        "stock": 50
+      }
+    ],
+    "reviews": [
+      {
+        "user": "carol",
+        "rating": 5,
+        "comment": "Excellent sound."
+      }
+    ]
+  }
+]
